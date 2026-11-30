@@ -1,0 +1,13 @@
+# IT-20261130-67 — When memory outlives its purpose
+Parent: [66](2026-11-30-invisible-trail-reserve-66.md), recovered on main. Seven repositories rediscovered.
+Hypothesis: saturation history prolongs recovery even after disturbance removal. Same scalar plant and controller as parent, capacity 3, disturbance 4 for T steps then zero. Compare ordinary integration with conditional integration (freeze outward updates when saturated). Recovery is first post-removal index after which all remaining 300-step observations stay within 0.05. Peak is negative overshoot magnitude.
+Results: [{"T":20,"plain":{"peak":13.287294901295741,"settle":61,"z":-1.0383310461857846e-14},"anti":{"peak":8.084038768688373,"settle":53,"z":7.253335066092128e-15}},{"T":100,"plain":{"peak":14.995846162512201,"settle":88,"z":2.6018783088495424e-13},"anti":{"peak":8.082454856849465,"settle":53,"z":7.311206338374725e-15}},{"T":200,"plain":{"peak":14.99999789375417,"settle":121,"z":-8.437919149415743e-12},"anti":{"peak":8.082454857177737,"settle":53,"z":7.311206339397225e-15}}]
+Three assertions passed: long exposure increases ordinary recovery time relative to medium exposure; conditional integration reduces long-exposure recovery and overshoot. Counterexample: short exposure need not produce large windup; conditional integration is not universally optimal, and this model assumes known actuator limits. No biological or therapeutic inference.
+Six branches: structural memory (stale accumulator), regulation (saturation), reciprocal adaptation (conditional updates), absence (hidden history), disobedience (refuse unexecutable correction), punchline (delayed reversal as analogy). Open branch: compare back-calculation, noisy sensors and changing actuator limits; investigate when forgetting destroys useful memory.
+CI: parent records November 30 partial inspection; no duplicate. Push/manual unverified. Isolated research file, no direct studio coordination, no paid services.
+## Reproduce with JavaScript
+```js
+function run(anti,T){let y=0,z=0,peak=0,settle=null,trace=[];for(let t=0;t<T+300;t++){let u=Math.max(-3,Math.min(3,-z));y=.8*y+u+(t<T?4:0);let dz=.05*y;if(!anti||!((z>=3&&dz>0)||(z<=-3&&dz<0)))z+=dz;if(t>=T){peak=Math.max(peak,-y);trace.push(y)}}for(let i=0;i<trace.length;i++)if(trace.slice(i).every(v=>Math.abs(v)<.05)){settle=i;break}return {peak,settle,z}}
+const rows=[20,100,200].map(T=>({T,plain:run(false,T),anti:run(true,T)}));
+if(!(rows[2].plain.settle>rows[2].anti.settle&&rows[2].plain.peak>rows[2].anti.peak&&rows[2].plain.settle>rows[1].plain.settle))throw Error("check");console.log(rows);
+```
