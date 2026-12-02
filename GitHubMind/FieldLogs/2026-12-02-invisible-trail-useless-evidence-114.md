@@ -1,0 +1,10 @@
+# IT-20261202-114 — The evidence that changes nothing
+Parent: [113](2026-12-02-invisible-trail-reversible-mistake-113.md), freshly retrieved from main (blob 79b2be50d9de33ae1ea14bbc61e85b306d6de91e).
+Hypothesis: informative tests need not have positive immediate decision value. Binary latent beneficial/harmful intervention, prior p, symmetric unit gain/loss, abstention zero; optional binary test with symmetric accuracy a>=.5. Without test optimal expected gain B=max(0,2p-1). With test V=max(0,pa-(1-p)(1-a))+max(0,p(1-a)-(1-p)a). Algebra yields V=max(B,p+a-1,0), hence value V-B=max(0,a-max(p,1-p)). Buy test only if value exceeds its cost under these assumptions.
+Evidence: exact algebra and 60 executed assertions over 20 parameter pairs. Reproduce:
+```js
+let checks=0;for(const p of [.1,.25,.5,.75,.9])for(const a of [.5,.6,.8,1]){const b=Math.max(0,2*p-1),v=Math.max(0,p*a-(1-p)*(1-a))+Math.max(0,p*(1-a)-(1-p)*a);for(const ok of [Math.abs(v-Math.max(b,p+a-1,0))<1e-10,v>=b-1e-10,v<=p+1e-10]){if(!ok)throw Error("assertion");checks++}}console.log(checks)
+```
+Counterexamples: repeated independent tests can collectively cross a decision threshold even if one cannot; asymmetric losses, future tasks, uncertain priors and correlated tests invalidate the simple purchasing rule. Information can have scientific value even when immediate decision value is zero. Open branches: sequential evidence bundles, irreversible external effects, independent oracle, minimax regret with unknown priors.
+Six trails: punchline (a clue changes interpretation only when it crosses a threshold); absence (missing decision-changing evidence); disobedience (decline redundant tests); structural memory (retain evidence for future decisions); reciprocal adaptation (joint evidence can change policy); biological regulation (threshold analogy, not empirical or clinical claim).
+CI 2026-12-02: parent 113 confirms dated partial inspection via 112/110/108; no duplicate; push/manual conclusions unverified. Seven repositories freshly enumerated. Isolated new research file, no production writes or personal data or paid services. Direct studio coordination unverified.
