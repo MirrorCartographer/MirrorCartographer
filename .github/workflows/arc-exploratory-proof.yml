@@ -1,0 +1,37 @@
+name: ARC exploratory reproducibility proof
+on:
+  push:
+    paths:
+      - 'research/arc/reproduction/**'
+      - '.github/workflows/arc-exploratory-proof.yml'
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run the baseline comparison and assert exact results
+        working-directory: research/arc/reproduction
+        run: |
+          python arc_baseline_comparison.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("arc_baseline_comparison.json").read_text())
+          assert r["total"] == 15, r
+          assert r["fixed_baseline_passed"] == 8, r
+          assert r["adaptive_passed"] == 12, r
+          print("PASS: 8/15 fixed-rule versus 12/15 adaptive, 15 leave-one-out folds")
+          PY
+      - name: Publish machine-readable proof artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: arc-exploratory-baseline-results
+          path: research/arc/reproduction/arc_baseline_comparison.json
+          retention-days: 90
