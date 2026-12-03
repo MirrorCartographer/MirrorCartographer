@@ -22,6 +22,11 @@ assert all(item["solved"] for item in results), "A legacy solved task regressed"
 
 report = json.loads((ROOT / "arc_baseline_comparison.json").read_text())
 assert report["total"] == 15
+assert len(report["rows"]) == report["total"], "Reported denominator differs from individual cases"
+assert len({(row["task"], row["heldout"]) for row in report["rows"]}) == 15, "Duplicate or missing holdouts"
+assert set(row["task"] for row in report["rows"]) == set(tasks), "Task IDs drifted"
+assert sum(bool(row["fixed_baseline"]) for row in report["rows"]) == report["fixed_baseline_passed"], "Fixed baseline aggregate differs from rows"
+assert sum(bool(row["adaptive"]) for row in report["rows"]) == report["adaptive_passed"], "Adaptive aggregate differs from rows"
 assert report["fixed_baseline_passed"] == 8
 assert report["adaptive_passed"] == 12
 
@@ -30,6 +35,9 @@ manifest = {
     "legacy_task_ids": list(tasks),
     "legacy_solved": sum(item["solved"] for item in results),
     "legacy_total": len(results),
+    "holdout_case_count_verified": len(report["rows"]),
+    "holdout_task_ids_verified": sorted(set(row["task"] for row in report["rows"])),
+    "aggregate_counts_reconciled_to_rows": True,
     "leave_one_out_adaptive": report["adaptive_passed"],
     "leave_one_out_fixed": report["fixed_baseline_passed"],
     "leave_one_out_total": report["total"],
