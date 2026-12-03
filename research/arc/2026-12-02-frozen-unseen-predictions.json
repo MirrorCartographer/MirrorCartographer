@@ -1,0 +1,123 @@
+{
+  "protocol": "Frozen candidate functions and exact training fit; first three surviving rules; no modifications on selected tasks. Predictions committed before evaluating test outputs. Public ARC-AGI-1 training partition, not private evaluation.",
+  "source_commit": "aa0cb66c0c3d938539c36e7337fef94bbc0ec5a2",
+  "tasks": [
+    {
+      "id": "025d127b",
+      "train_examples": 2,
+      "selected_rules": [],
+      "predictions": [
+        [
+          {
+            "rule": "abstain",
+            "grid": null
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05f2a901",
+      "train_examples": 3,
+      "selected_rules": [],
+      "predictions": [
+        [
+          {
+            "rule": "abstain",
+            "grid": null
+          }
+        ]
+      ]
+    },
+    {
+      "id": "0a938d79",
+      "train_examples": 4,
+      "selected_rules": [],
+      "predictions": [
+        [
+          {
+            "rule": "abstain",
+            "grid": null
+          }
+        ]
+      ]
+    },
+    {
+      "id": "0b148d64",
+      "train_examples": 3,
+      "selected_rules": [],
+      "predictions": [
+        [
+          {
+            "rule": "abstain",
+            "grid": null
+          }
+        ]
+      ]
+    },
+    {
+      "id": "0ca9ddb6",
+      "train_examples": 3,
+      "selected_rules": [],
+      "predictions": [
+        [
+          {
+            "rule": "abstain",
+            "grid": null
+          }
+        ]
+      ]
+    },
+    {
+      "id": "1cf80156",
+      "train_examples": 3,
+      "selected_rules": [],
+      "predictions": [
+        [
+          {
+            "rule": "abstain",
+            "grid": null
+          }
+        ]
+      ]
+    },
+    {
+      "id": "1e0a9b12",
+      "train_examples": 3,
+      "selected_rules": [],
+      "predictions": [
+        [
+          {
+            "rule": "abstain",
+            "grid": null
+          }
+        ]
+      ]
+    },
+    {
+      "id": "1f0c79e5",
+      "train_examples": 4,
+      "selected_rules": [],
+      "predictions": [
+        [
+          {
+            "rule": "abstain",
+            "grid": null
+          }
+        ]
+      ]
+    },
+    {
+      "id": "2c608aff",
+      "train_examples": 4,
+      "selected_rules": [],
+      "predictions": [
+        [
+          {
+            "rule": "abstain",
+            "grid": null
+          }
+        ]
+      ]
+    }
+  ]
+}
