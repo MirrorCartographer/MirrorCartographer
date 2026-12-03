@@ -29,9 +29,15 @@ jobs:
           assert r["adaptive_passed"] == 12, r
           print("PASS: 8/15 fixed-rule versus 12/15 adaptive, 15 leave-one-out folds")
           PY
+      - name: Verify version continuity and preserve legacy capabilities
+        working-directory: research/arc/reproduction
+        run: |
+          python arc_version_continuity.py
       - name: Publish machine-readable proof artifact
         uses: actions/upload-artifact@v4
         with:
           name: arc-exploratory-baseline-results
-          path: research/arc/reproduction/arc_baseline_comparison.json
+          path: |
+            research/arc/reproduction/arc_baseline_comparison.json
+            research/arc/reproduction/arc_version_continuity.json
           retention-days: 90
