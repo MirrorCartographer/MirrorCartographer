@@ -36,3 +36,11 @@ The recorded research concept is *identity through change*: preserve object, reg
 6. Attribute human hypotheses and AI-generated implementation separately, using dated primary records where available.
 
 **Status:** preliminary internal replication and baseline comparison. Publicly documented; independent reproduction and novel discovery unverified.
+
+## Disclosure and attribution clarification (2026-12-02)
+
+The ARC-AGI tasks and their public input/output examples are **external benchmark material**, not invented by this project. The candidate transformations (rotations, reflections, recoloring, repetition, grid intersection, region filling) are familiar programming and ARC-style techniques; this record does **not** claim their mathematical novelty. The particular experimental code and combination of rules were developed in the project with AI assistance. A historical source audit has **not** established that all code is independently original or that Charity authored every algorithmic choice.
+
+A public commit provides a dated record and source trace but **does not prevent copying, prove exclusive ownership, or establish patent rights**. The public proof lane intentionally includes only demonstrator code and public benchmark examples. Any unreleased methods, sensitive provenance, or potentially protectable research should be reviewed before disclosure. Existing publication cannot be made confidential retroactively. GitHub repository visibility and absence/presence of a license are separate questions from copyright and rights in the underlying ARC task data.
+
+The intended public-facing proof exhibit should show exact task IDs, prediction grids, withheld targets only after evaluation, baselines, reproducible code versions, machine-generated run logs, and clear limits; it must not imply novel discovery from these four examples.
