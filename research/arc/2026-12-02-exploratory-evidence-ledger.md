@@ -44,3 +44,7 @@ The ARC-AGI tasks and their public input/output examples are **external benchmar
 A public commit provides a dated record and source trace but **does not prevent copying, prove exclusive ownership, or establish patent rights**. The public proof lane intentionally includes only demonstrator code and public benchmark examples. Any unreleased methods, sensitive provenance, or potentially protectable research should be reviewed before disclosure. Existing publication cannot be made confidential retroactively. GitHub repository visibility and absence/presence of a license are separate questions from copyright and rights in the underlying ARC task data.
 
 The intended public-facing proof exhibit should show exact task IDs, prediction grids, withheld targets only after evaluation, baselines, reproducible code versions, machine-generated run logs, and clear limits; it must not imply novel discovery from these four examples.
+
+## Public execution confirmation
+
+GitHub Actions run [47010477546](https://github.com/MirrorCartographer/MirrorCartographer/actions/runs/47010477546) completed successfully (UTC 2026-12-03 01:18, Eastern 2026-12-02 20:18). Job `reproduce` passed, asserted 8/15 fixed versus 12/15 adaptive, and uploaded machine-readable artifact [15674835007](https://github.com/MirrorCartographer/MirrorCartographer/actions/runs/47010477546/artifacts/15674835007). This confirms execution on GitHub-hosted infrastructure; it does not demonstrate a blind task evaluation or independent third-party scientific replication.
