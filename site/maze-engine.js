@@ -25,6 +25,7 @@ const PORTALS=[
  {id:'artists',name:'ARTISTS',glyph:'✥',line:'Nobody wants a frame around a wildfire.',route:'./entrances/art.html',color:'#d3b886',sound:9},
  {id:'orchard',name:'NIGHT SHIFT',glyph:'♣',line:'The trees have been working since you slept.',route:'./companion/atlas/rooms/night-shift-orchard/',color:'#a9c66b',sound:2},
  {id:'screen',name:'CHANNEL 08 · LIVING TELEVISION',glyph:'▣',line:'The dog has a television show. You can write the next episode.',route:'./broadcast/',color:'#f3a879',sound:7},
+ {id:'witness',name:'OFFICE OF ALMOST-KNOWN THINGS',glyph:'?',line:'Three causes, one symptom. The clerk will accept insufficient evidence.',route:'./expeditions/almost-known.html',color:'#e2bf87',sound:5},
 ];
 const STORAGE='mc.living-country.2', TRACE='mc.living-country.trace.1';
 function get(key,fallback){try{const o=localStorage.getItem(key);return o===null?fallback:JSON.parse(o)}catch{return fallback}}
@@ -143,6 +144,8 @@ function drawPortal(p,X,Y){
  ctx.lineCap='round';ctx.lineJoin='round';ctx.lineWidth=2.6;ctx.strokeStyle=col;ctx.fillStyle='#0c1313d0';
  // Twelve hand-built portal species. No repeated "feature card" shell.
  switch(p.id){
+  case 'witness':
+   ctx.beginPath();ctx.moveTo(-rr*.72,rr*.72);ctx.lineTo(-rr*.72,-rr*.25);ctx.quadraticCurveTo(0,-rr*1.12,rr*.72,-rr*.25);ctx.lineTo(rr*.72,rr*.72);ctx.closePath();ctx.fill();ctx.stroke();circle(0,-rr*.22,rr*.28,null,col);line(-rr*.48,rr*.36,rr*.48,rr*.36,col);for(let i=-1;i<=1;i++)circle(i*rr*.28,rr*.53,rr*.075,col);break;
   case 'sky':
    ctx.beginPath();ctx.moveTo(-rr*.5,-rr*.65);ctx.lineTo(rr*.1,-rr*.1);ctx.lineTo(-rr*.18,rr*.24);ctx.lineTo(rr*.55,rr*.57);ctx.lineTo(rr*.06,-rr*.03);ctx.lineTo(rr*.31,-rr*.47);ctx.stroke();
    for(let i=0;i<6;i++)line(-rr+(i*.32*rr),rr*.66,-rr+(i*.32*rr)-3,rr*.85,col+'99');break;
