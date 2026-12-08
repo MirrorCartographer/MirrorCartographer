@@ -38,3 +38,9 @@ This document records public-safe design requirements; it contains no private co
 - No personal autobiographical retrieval is a prerequisite for new creative work. Use fictional or explicitly public material for public releases. Do not publish private historical records or infer that a historical circumstance still applies.
 - Newer explicit user guidance takes precedence over conflicting older design preferences. Where there is no current confirmation, leave personal status unspecified.
 - Use opt-in local annotations and explicit as-of dates for longitudinal tools. An expired review date is a prompt for review, not proof that something became false.
+
+## Experience quality gate
+- Improve existing rooms before expanding the inventory; art should occupy the experience rather than decorate a form.
+- Keep related rooms linked with contextual routes, large readable controls and optional technical detail. Preserve every existing record schema unless a migration is documented.
+- A successful build is not visual verification. Check actual mobile layout, interaction and audio when browser access permits; disclose untested behavior.
+- Keep scientific and administrative instruments legible and factual, not decorative at the expense of utility. Historical personal circumstances are never required for new art.
