@@ -29,3 +29,12 @@ This document records public-safe design requirements; it contains no private co
 - [Wordless Door](../site/expeditions/wordless-door.html): deliberate direct-message selection, visual marks, optional sonification, low-effort mode and explicit local import/export.
 - [Threadkeeper](../site/expeditions/threadkeeper.html): compares two explicitly imported Wordless Door or Distances records, with unknowns preserved, and exports the source collection.
 - Neither instrument transmits private input. Browser/runtime accessibility and participant usefulness still require testing. No clinical or therapeutic claims.
+
+## Temporal integrity and creative provenance
+- Recover design intentions without assuming the creator's or a visitor's former circumstances, relationships, location, symptoms, preferences, plans or beliefs remain current.
+- Treat historical personal statements as dated reports, not standing facts. Unknown dates remain unknown; a retrieval date is not an observation date.
+- Separate authored observations, interpretations, fictional material, hypotheses, corrections and currently confirmed statements. Do not use fictional art as evidence about a person.
+- A later correction supersedes the earlier claim only for the relevant scope; preserve history privately when the person chooses to retain it. A past record must not silently become a current fact.
+- No personal autobiographical retrieval is a prerequisite for new creative work. Use fictional or explicitly public material for public releases. Do not publish private historical records or infer that a historical circumstance still applies.
+- Newer explicit user guidance takes precedence over conflicting older design preferences. Where there is no current confirmation, leave personal status unspecified.
+- Use opt-in local annotations and explicit as-of dates for longitudinal tools. An expired review date is a prompt for review, not proof that something became false.
