@@ -55,6 +55,8 @@ Three independent puzzle-world source packages—[B: The Between](https://github
 
 **[The House Voice: a field manual for not becoming a brochure](docs/VOICE_OF_THE_LIVING_COUNTRY.md)** — the writing standard used across public rooms, research copy, and future updates.
 
+**[Original-purpose implementation contract](docs/ORIGINAL_PURPOSE_CONTRACT.md)** — continuity requirements recovered across project phases; current implementations and remaining acceptance criteria, without publishing private records.
+
 ## The house rules (yes, there are rules)
 
 - No coercive reflection; no mandatory confession. Symbols belong to the person using them.
