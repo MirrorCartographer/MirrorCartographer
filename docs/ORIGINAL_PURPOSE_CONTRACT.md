@@ -44,3 +44,6 @@ This document records public-safe design requirements; it contains no private co
 - Keep related rooms linked with contextual routes, large readable controls and optional technical detail. Preserve every existing record schema unless a migration is documented.
 - A successful build is not visual verification. Check actual mobile layout, interaction and audio when browser access permits; disclose untested behavior.
 - Keep scientific and administrative instruments legible and factual, not decorative at the expense of utility. Historical personal circumstances are never required for new art.
+
+## Esse quam videri — substance before display
+The North Carolina motto is a design principle, not a recurring slogan. Express regional pride through craftsmanship, restraint, natural textures, useful mechanisms, and quiet humor. Do not turn it into a claim about every resident, a compulsory regional aesthetic, or an autobiographical assertion. Every public claim about a capability must distinguish implementation, execution, and verified usefulness. Preserve individual room identities and accessible exits. Prefer repair, evidence, and coherent interaction to decorative claims of sophistication. No repeated motto banners.
